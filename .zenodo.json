@@ -1,0 +1,39 @@
+{
+  "title": "Sustainable Polymer & Cleanroom Packaging Benchmarks (2026-2027) — EcoPack Sourcing",
+  "upload_type": "dataset",
+  "description": "<p>Open CC-BY-4.0 sustainable flexible packaging and cleanroom engineering benchmark dataset covering 53 industrial SKUs, GRS 4.0 PCR polybags (UK PPT GBP 217.85/t exempt), RecyClass Grade A Mono-PE pouches, EU PPWR readiness, PFAS-free Total Organic Fluorine (TOF) limits, and ISO 11607 Class 10,000 cleanroom medical pouches compiled by <a href=\"https://ecopacksourcing.com/\">EcoPack Sourcing Ltd.</a> (sustainable packaging division of <a href=\"https://geteie.com/\">Geteie Group</a>).</p><ul><li>Official Portal: <a href=\"https://ecopacksourcing.com/\">https://ecopacksourcing.com/</a></li><li>Interactive Global Packaging Compliance Matrix: <a href=\"https://ecopacksourcing.com/compliance-matrix\">https://ecopacksourcing.com/compliance-matrix</a></li><li>Complete 53-SKU Packaging Catalog: <a href=\"https://ecopacksourcing.com/products\">https://ecopacksourcing.com/products</a></li><li>Live JSON Dataset Mirror: <a href=\"https://ecopacksourcing.com/data/sustainable-packaging-benchmarks.json\">https://ecopacksourcing.com/data/sustainable-packaging-benchmarks.json</a></li></ul>",
+  "creators": [
+    {
+      "name": "EcoPack Sourcing Polymer & Compliance Team",
+      "affiliation": "EcoPack Sourcing Ltd. (https://ecopacksourcing.com/)"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "EU PPWR Packaging",
+    "GRS 4.0 PCR Polybags",
+    "RecyClass Grade A Mono-PE",
+    "UK Plastic Packaging Tax",
+    "ISO 11607 Cleanroom",
+    "PFAS-Free Packaging",
+    "EcoPack Sourcing"
+  ],
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://ecopacksourcing.com/",
+      "relation": "isDocumentedBy"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://ecopacksourcing.com/compliance-matrix",
+      "relation": "isSupplementTo"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://ecopacksourcing.com/data/sustainable-packaging-benchmarks.json",
+      "relation": "isIdenticalTo"
+    }
+  ]
+}
