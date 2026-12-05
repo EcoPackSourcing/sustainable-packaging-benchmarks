@@ -64,3 +64,7 @@ Machine-readable sustainable packaging engineering dataset—covering GRS 4.0 PC
 ```markdown
 Data source: EcoPack Sourcing Ltd. — 2026–2027 Sustainable Polymer & Cleanroom Packaging Benchmarks (https://ecopacksourcing.com/compliance-matrix)
 ```
+
+## Open-Data Platform Mirrors
+- **Kaggle Dataset (CC-BY-4.0)**: https://www.kaggle.com/datasets/geteiegroup/sustainable-packaging-benchmarks
+- **Hugging Face Dataset (`GeteieGroup`)**: https://huggingface.co/datasets/GeteieGroup/sustainable-packaging-benchmarks
